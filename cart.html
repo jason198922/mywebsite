@@ -1,0 +1,66 @@
+899.99DOCTYPE HTML>
+<html lang="en">
+<meta name="viewpoint">
+<meta charset="UTF-8">
+<head>
+    <link href="style.css" rel="stylesheet" type="text/css">
+
+<title></title>
+</head>
+<body>
+    <div class=“image-container”>
+    <img class=“banner” src="images/banner.png" alt=“banner”></div>
+<div class="navbar">
+    <a href="index.html" class="navbar">Home</a>
+    <a href="about.html"class="navbar">About Us</a>
+    <a href="form.html"class="navbar">Contact Us</a>
+    <a href="Product.html" class="navbar">Products</a>
+    <a href="cart.html" class="navbar">Shopping Cart</a>
+    </div>
+
+    <div class="cart">
+        <h1>Shopping Cart</h1>
+        <div class="item">
+<img src="images/football 2.png" alt="football">
+            <span>Football training adults price</span>
+            <span>£899.99</span>
+            <button id="addToCartBtn" onclick="addToCart(10)">Add to Cart</button>
+        </div>
+        <div class="item">
+<img src="images/football.png" alt="football">
+            <span>football training children from 3 to 10 years old. 
+                free football and team shirt for joining training program</span>
+            <span>£399.99</span>
+            <button id="addToCartBtn" onclick="addToCart(10)">Add to Cart</button>
+         </div>
+        <div class="item">
+            <div class="cart">
+        <h1>Shopping Cart</h1>
+        <div class="item">
+<img src="images/football 2.png" alt="football">
+            <span>Football training under 3 years of age price</span>
+            <span>£0.00 free</span>
+            <button id="addToCartBtn" onclick="addToCart(10)">Add to Cart</button>
+        </div>
+        <div class="item">
+
+ 
+                            </div>
+                </div>
+            
+                            
+<script>
+let total = 0;
+function addToCart(price) {
+total += price;
+document.getElementById('total').innerText = total.toFixed(2);
+}
+</script>
+<script>
+document.getElementById('addToCartBtn').addEventListener('click', function() {
+var sound = document.getElementById('cartSound');
+sound.play();
+});
+</script>
+</body>
+</html> 
